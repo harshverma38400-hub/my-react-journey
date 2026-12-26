@@ -1,8 +1,5 @@
 
 import './App.css'
-
-
-
 function App() {
 
     const onMouse = () => {
@@ -27,9 +24,7 @@ if(em>0){
 else{
     console.log("pirates");
     
-}
-       
-        
+}    
       }
 
  return (

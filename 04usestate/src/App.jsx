@@ -38,7 +38,6 @@ function App() {
 <button onClick={(()=>setdata(data+1))}>inc</button>
 <button onClick={(()=>setdata(data-1))}>dec</button>
 <button onClick={(()=>setdata(data+5))}>double</button>  */}
-
        </div>
 
     

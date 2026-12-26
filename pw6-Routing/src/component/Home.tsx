@@ -8,7 +8,7 @@ import Potal from "../createPortal/Potal"
   const {count,increment,decrement}=useCounter()
   
   const handle =()=>{
-    if(count == 0){ return }  decrement() }
+    //if(count == 0){ return }  decrement() }
 
     const [data,setdata]=useState(false)
 
